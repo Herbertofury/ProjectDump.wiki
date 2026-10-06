@@ -1,3 +1,9 @@
+# Canonical project destination
+
+This project has moved to [Minecraft-Vulkan-Hybrid](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid). Complete source/history/build recipes/assets/licenses and actual measurements are on the [migration feature branch](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/tree/migration/projectdump-20261004) and [draft PR1](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/pull/1). Use the [canonical wiki](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/wiki) and [current native-required full-pack report](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/blob/migration/projectdump-20261004/benchmarks/results/fullpack-20261005/no-aux-performance/REPORT.md). Latest isolated testing removes Oculus/Indigo and20 auxiliary optimizers while preserving gameplay/API content and exact recoverable copies. Native preflight still blocks untranslated gameplay calls; full native1500/2400FPS and shader/content parity are not achieved. Earlier2000+ values describe smaller native scenes, not a working complete Oculus pack. Main remains unchanged pending review. The exact original release record below remains preserved.
+
+---
+
 # HariMultiThread Ultimate — Vulkan hybrid
 
 Minecraft **1.20.1 · Forge 47.4.23 · Java 17**. Accepted release: **2.4.10-noxviola.1-vulkan-hybrid**.
