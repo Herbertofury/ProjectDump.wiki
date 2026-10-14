@@ -1,3 +1,9 @@
+# Canonical project destination
+
+This project has moved to [Minecraft-Vulkan-Hybrid](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid). Use its [migration feature branch](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/tree/migration/projectdump-20261004), [draft PR1](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/pull/1), [canonical wiki](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/wiki) and [current native pixel-buffer evidence](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/blob/migration/projectdump-20261004/benchmarks/results/native-pixel-buffers-20261014/REPORT.md). Hari38 passes62 actual Vulkan GPU cases with original Xaero GAME pixel methods, real mapped storage and retained UI/fence/state evidence. A327-JAR shadow still blocks472 references/235 APIs across21 archives; complete-pack2,000FPS and earlier1,500/2,432-2,470 goals remain unachieved. Installed327 hashes/personal worlds/profiles/accounts stay preserved; no OpenGL fallback or performance claim. Original release content below is retained verbatim for provenance. Main/release/access settings are unchanged. The hourly mirror may overwrite this pointer until separately authorized PR30 durability work.
+
+---
+
 # HariMultiThread Ultimate — Vulkan hybrid
 
 Minecraft **1.20.1 · Forge 47.4.23 · Java 17**. Accepted release: **2.4.10-noxviola.1-vulkan-hybrid**.
