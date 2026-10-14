@@ -1,9 +1,3 @@
-# Canonical project destination
-
-This project has moved to [Minecraft-Vulkan-Hybrid](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid). Complete source, licenses/assets and relevant history are on the [migration feature branch](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/tree/migration/projectdump-20261004) and [draft PR1](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/pull/1). Use the [canonical wiki](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/wiki) and [current native UI proof](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/blob/migration/projectdump-20261004/benchmarks/results/native-ui-atlas-20261014/REPORT.md). Renderer-only Hari36 passes56 actual Vulkan GPU cases with the installed font atlas, real programs/fences and original state callers; a327-JAR shadow still blocks488 references/237 APIs across21 archives. Installed327 hashes and personal Noxviola remain preserved. Full-pack2,000FPS and earlier1,500/2,432-2,470 goals are unachieved; no OpenGL fallback or performance claim is accepted. Original release claims below remain provenance, not full-pack evidence. Main/release/access permissions remain unchanged; the hourly mirror can overwrite the pointer until separately authorized PR30 durability work.
-
----
-
 # HariMultiThread Ultimate — Vulkan hybrid
 
 Minecraft **1.20.1 · Forge 47.4.23 · Java 17**. Accepted release: **2.4.10-noxviola.1-vulkan-hybrid**.
