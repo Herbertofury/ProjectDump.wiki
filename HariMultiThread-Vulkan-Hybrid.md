@@ -1,9 +1,3 @@
-# Canonical project destination
-
-This project has moved to [Minecraft-Vulkan-Hybrid](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid). Complete source, licenses, assets and relevant history are on the [migration feature branch](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/tree/migration/projectdump-20261004) and [draft PR1](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/pull/1). Use the [canonical wiki](https://github.com/Herbertofury/Minecraft-Vulkan-Hybrid/wiki) for build instructions and current native/modpack status. Actual newer Flywheel/original machinery/UI/swing runtime passes19 bounded Vulkan checks; the complete327-JAR native candidate still blocks532 references/263 APIs across21 archives and full-pack2,000FPS remains unachieved. Original release claims below are retained for provenance and do not establish full-pack performance. Main remains unchanged; no release/personal promotion. The hourly mirror can overwrite this pointer until separately authorized PR30 durability work.
-
----
-
 # HariMultiThread Ultimate — Vulkan hybrid
 
 Minecraft **1.20.1 · Forge 47.4.23 · Java 17**. Accepted release: **2.4.10-noxviola.1-vulkan-hybrid**.
